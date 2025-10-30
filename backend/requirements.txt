@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+mysql-connector-python
+pydantic
+python-dotenv
+requests
+openai
+pypdf2
+pandas
